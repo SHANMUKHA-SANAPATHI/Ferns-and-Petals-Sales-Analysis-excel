@@ -30,8 +30,8 @@ This project analyzes the sales data of **Ferns N Petals (FNP)** to uncover key 
 
 ## 📸 Dashboard Screenshot
 ### 🏷️ Sales Overview  
-![Sales Overview](images/dashboard.png)
-![PowerPivot](images/insights.png)
+![Sales Overview](FNP Sales Analysis Dashboard\images\dashboard.png)
+![PowerPivot](FNP Sales Analysis Dashboard\images\insights.png)
 
 ## 🔍 Insights & Findings
 - Sales peak during **festive occasions** like **Holi and Raksha Bandhan**.
